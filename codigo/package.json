@@ -1,0 +1,13 @@
+{
+  "name": "m5-backend-agentes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node start.mjs"
+  },
+  "dependencies": {
+    "better-auth": "1.7.31",
+    "pg": "8.23.1",
+    "pg-boss": "12.43.0"
+  }
+}
