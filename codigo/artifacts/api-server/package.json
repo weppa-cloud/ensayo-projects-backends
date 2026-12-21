@@ -1,0 +1,12 @@
+{
+  "name": "@workspace/api-server",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node src/index.js" },
+  "dependencies": {
+    "@workspace/db": "workspace:*",
+    "better-auth": "1.7.31",
+    "express": "5.1.0",
+    "multer": "2.0.2"
+  }
+}
